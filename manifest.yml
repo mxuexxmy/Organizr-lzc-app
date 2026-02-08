@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: Organizr
+package: xyz.mxue.organizr
+version: 0.0.1
+description: Bullr 允许您设置“标签”，将所有加载在一个网页。然后，您可以轻松地在服务器上工作。你甚至可以打开两个标签并排。P2P 是所有服务器应用程序的前端管理器。
+homepage: https://github.com/causefx/Organizr
+author: causefx
+application:
+  subdomain: organizr
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://organizr.xyz.mxue.organizr.lzcapp:80/
+services:
+  organizr:
+    image: registry.lazycat.cloud/mxuexxmy/organizr/organizr:980796e4b9fa5c19
+    environment:
+      - PUID=1026
+      - PGID=100
+    binds:
+      - /lzcapp/var/config:/config

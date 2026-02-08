@@ -1,0 +1,11 @@
+services:
+  organizr:
+    image: organizr/organizr
+    container_name: organizr
+    environment:
+      - PUID=1026
+      - PGID=100
+    ports:
+      - "8090:80"
+    volumes:
+      - ./organizr:/config

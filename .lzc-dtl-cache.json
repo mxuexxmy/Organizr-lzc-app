@@ -1,0 +1,30 @@
+{
+  "name": "Organizr",
+  "package": "xyz.mxue.organizr",
+  "description": "Bullr 允许您设置“标签”，将所有加载在一个网页。然后，您可以轻松地在服务器上工作。你甚至可以打开两个标签并排。P2P 是所有服务器应用程序的前端管理器。",
+  "homepage": "https://github.com/causefx/Organizr",
+  "author": "causefx",
+  "app_features": [],
+  "subdomain": "organizr",
+  "version": "0.0.1",
+  "iconPath": "mstile-150x150.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "organizr_8090_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_organizr_organizr": {
+    "originalImage": "organizr/organizr",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/organizr/organizr:980796e4b9fa5c19",
+    "timestamp": "2025-04-16T12:21:03.958Z"
+  },
+  "organizr_volume_/config_action": "emptyDir",
+  "organizr_volume_/config_location": "app_data"
+}
